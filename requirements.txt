@@ -1,0 +1,27 @@
+# PNG到CHK转换器 - 依赖包列表
+
+# GUI框架
+PyQt6>=6.5.0
+
+# 图像处理
+Pillow>=10.0.0
+
+# 数值计算
+numpy>=1.24.0
+
+# 机器学习 (用于颜色聚类)
+scikit-learn>=1.3.0
+
+# 图像处理 (用于Lab颜色空间转换)
+scikit-image>=0.21.0
+
+# 可选优化依赖项
+# 用于更快的图像处理
+opencv-python>=4.8.0
+
+# 用于JIT编译优化
+numba>=0.58.0
+
+# 用于Windows快捷方式创建
+pywin32>=306; sys_platform == "windows"
+winshell>=0.6; sys_platform == "windows"
