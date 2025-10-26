@@ -28,7 +28,7 @@ pip install -r requirements.txt
 
 1. 克隆项目仓库：
    ```bash
-   git clone <仓库地址>
+   git clone https://github.com/Lzh102938/ChkPix
    ```
 2. 进入项目目录：
    ```bash
